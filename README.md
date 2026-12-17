@@ -244,7 +244,8 @@ The architecture is scalable and extensible to support longer observation period
 ## Supervising Professors
 
 - Dr. Yiru Zhang  
-- Dr. Li Yue  
+- Dr. Li Yue
+- --
 
 ---
 
